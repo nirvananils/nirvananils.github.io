@@ -214,6 +214,21 @@ a { color: var(--accent); text-decoration: none; }
   margin: 24px 0;
 }
 
+.post-figure {
+  margin: 28px 0;
+}
+.post-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+.post-figure figcaption {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+}
+
 .hero-coords {
   font-family: var(--font-mono);
   font-size: 0.82rem;
